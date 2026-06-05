@@ -1,0 +1,785 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Station Tinchlik",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.219163,
+          41.331467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Station Beruniy",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.205597,
+          41.345326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Station Chorsu",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.236546,
+          41.325014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Station Gafur Gulam",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.245439,
+          41.327939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Station Alisher Navoi",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.255734,
+          41.31963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Station Kosmonavt",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.263926,
+          41.305915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Station Oybek",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.272424,
+          41.299107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Station Tashkent",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.286582,
+          41.293098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Station Mashinasozlar",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.304934,
+          41.298877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Amir Temur Square",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.279737,
+          41.311081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Amir Temur Square",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.279737,
+          41.311081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Station Dostlik",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.3214,
+          41.29305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Station Texnopark",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.323796,
+          41.294717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Station Yashnobod",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.348794,
+          41.297792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Station Tuzel",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.356686,
+          41.291505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Station Olmos",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.360205,
+          41.281913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Station Rohat",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.364621,
+          41.265154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Station Yangiobod ",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.358347,
+          41.256107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "Station Qoyliq",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.326871,
+          41.23742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "Station Matonat",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.307675,
+          41.244474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "Station Kiyot",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.299042,
+          41.244455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "Station Talariq",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.284637,
+          41.244453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "Station Xonobod",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.270664,
+          41.230194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "Station Quruvchilar",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.260735,
+          41.221688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "Station Turon",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.233498,
+          41.210457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "Station Kipchak",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.221915,
+          41.205724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "Station Chinor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.218644,
+          41.207023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "Station Yangihayot",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.214003,
+          41.213497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "Station Sergeli",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.20912,
+          41.220204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "Station Uzgarish",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.203841,
+          41.227406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "Station Choshtepa",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.195674,
+          41.238755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "Station Olmazor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.19596,
+          41.256465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "Station Chilonzor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.205975,
+          41.275106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "Station Mirzo Ulugbek",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.210908,
+          41.282155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "Station Novza",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.22493,
+          41.292461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "Station Milliy Bog",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.234659,
+          41.304411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "Station Xalqlar Dostligi",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.24186,
+          41.311524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "Station Paxtakor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.25611,
+          41.31761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "Station Uzbekistan",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.252006,
+          41.310792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "Station Mustaqillik Maydoni",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.271274,
+          41.31556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "Station Amir Temur Xiyoboni",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.281506,
+          41.312268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "Station Hamid Olimjon",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.296248,
+          41.318858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Station Pushkin",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.311766,
+          41.322517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "Station Buyuk Ipak Yoli",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.327985,
+          41.32649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "Station Turkistan",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.297137,
+          41.378164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "Station Yunusobod",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.291685,
+          41.36559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "Station Shahriston",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.288783,
+          41.353808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "Station Bodomzor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.283429,
+          41.337663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "Station Minor",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.283788,
+          41.326991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "Station Abdulla Qodiriy",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.282997,
+          41.320612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "Station Yunus Rajabiy",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.284695,
+          41.313772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "Station Ming Orik",
+        "category": "Subway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.275802,
+          41.300069
+        ]
+      }
+    }
+  ]
+}

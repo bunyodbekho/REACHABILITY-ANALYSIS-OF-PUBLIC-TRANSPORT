@@ -1,0 +1,755 @@
+{
+  "hotspots": [
+    {
+      "id": 1,
+      "name": "Station Tinchlik",
+      "category": "Subway",
+      "latitude": 41.331467,
+      "longitude":69.219163
+    },
+
+    {
+      "id": 2,
+      "name": "Station Beruniy",
+      "category": "Subway",
+      "latitude": 41.345326, 
+      "longitude":69.205597
+    },
+
+    {
+      "id": 3,
+      "name": "Station Chorsu",
+      "category": "Subway",
+      "latitude": 41.325014, 
+      "longitude":69.236546
+    },
+
+   {
+      "id": 4,
+      "name": "Station Gafur Gulam",
+      "category": "Subway",
+      "latitude":41.327939, 
+      "longitude": 69.245439
+    },
+
+    {
+      "id": 5,
+      "name": "Station Alisher Navoi",
+      "category": "Subway",
+      "latitude": 41.319630, 
+      "longitude":69.255734
+    },
+
+    {
+      "id": 6,
+      "name": "Station Kosmonavt",
+      "category": "Subway",
+      "latitude": 41.305915, 
+      "longitude":69.263926
+    },
+
+    {
+      "id": 7,
+      "name": "Station Oybek",
+      "category": "Subway",
+      "latitude": 41.299107, 
+      "longitude": 69.272424
+    },
+
+    {
+      "id": 8,
+      "name": "Station Tashkent",
+      "category": "Subway",
+      "latitude": 41.293098, 
+      "longitude":69.286582
+    },
+
+    {
+      "id": 9,
+      "name": "Station Mashinasozlar",
+      "category": "Subway",
+      "latitude":41.298877, 
+      "longitude":69.304934
+    },
+
+    {
+      "id": 10,
+      "name": "Amir Temur Square",
+      "category": "Subway",
+      "latitude": 41.311081,
+      "longitude": 69.279737
+    },
+
+    {
+      "id": 11,
+      "name": "Amir Temur Square",
+      "category": "Subway",
+      "latitude": 41.311081,
+      "longitude": 69.279737
+    },
+
+    {
+      "id": 12,
+      "name": "Station Dostlik",
+      "category": "Subway",
+      "latitude": 41.293050, 
+      "longitude":69.321400
+    },
+
+    {
+      "id": 13,
+      "name": "Station Texnopark",
+      "category": "Subway",
+      "latitude": 41.294717, 
+      "longitude":69.323796
+    },
+
+    {
+      "id": 14,
+      "name": "Station Yashnobod",
+      "category": "Subway",
+      "latitude":41.297792, 
+      "longitude":69.348794
+    },
+
+    {
+      "id": 15,
+      "name": "Station Tuzel",
+      "category": "Subway",
+      "latitude":41.291505, 
+      "longitude": 69.356686
+    },
+
+    {
+      "id": 16,
+      "name": "Station Olmos",
+      "category": "Subway",
+      "latitude": 41.281913, 
+      "longitude":69.360205
+    },
+
+    {
+      "id": 17,
+      "name": "Station Rohat",
+      "category": "Subway",
+      "latitude":41.265154, 
+      "longitude":69.364621
+    },
+
+    {
+      "id": 18,
+      "name": "Station Yangiobod ",
+      "category": "Subway",
+      "latitude": 41.256107, 
+      "longitude":69.358347
+    },
+
+    {
+      "id": 19,
+      "name": "Station Qoyliq",
+      "category": "Subway",
+      "latitude":41.237420, 
+      "longitude":69.326871
+    },
+
+    {
+      "id": 20,
+      "name": "Station Matonat",
+      "category": "Subway",
+      "latitude": 41.244474, 
+      "longitude":69.307675
+    },
+
+    {
+      "id": 21,
+      "name": "Station Kiyot",
+      "category": "Subway",
+      "latitude": 41.244455, 
+      "longitude":69.299042
+    },
+
+    {
+      "id": 22,
+      "name": "Station Talariq",
+      "category": "Subway",
+      "latitude": 41.244453, 
+      "longitude":69.284637
+    },
+
+    {
+      "id": 23,
+      "name": "Station Xonobod",
+      "category": "Subway",
+      "latitude": 41.230194, 
+      "longitude":69.270664
+    },
+
+    {
+      "id": 24,
+      "name": "Station Quruvchilar",
+      "category": "Subway",
+      "latitude":41.221688, 
+      "longitude":69.260735
+    },
+
+    {
+      "id": 25,
+      "name": "Station Turon",
+      "category": "Subway",
+      "latitude": 41.210457, 
+      "longitude":69.233498
+    },
+
+    {
+      "id": 26,
+      "name": "Station Kipchak",
+      "category": "Subway",
+      "latitude":41.205724, 
+      "longitude":69.221915
+    },
+
+    {
+      "id": 27,
+      "name": "Station Chinor",
+      "category": "Subway",
+      "latitude":41.207023, 
+      "longitude":69.218644
+    },
+
+    {
+      "id": 28,
+      "name": "Station Yangihayot",
+      "category": "Subway",
+      "latitude": 41.213497, 
+      "longitude":69.214003
+    },
+
+    {
+      "id": 29,
+      "name": "Station Sergeli",
+      "category": "Subway",
+      "latitude": 41.220204, 
+      "longitude":69.209120
+    },
+
+    {
+      "id": 30,
+      "name": "Station Uzgarish",
+      "category": "Subway",
+      "latitude": 41.227406, 
+      "longitude":69.203841
+    },
+
+    {
+      "id": 31,
+      "name": "Station Choshtepa",
+      "category": "Subway",
+      "latitude": 41.238755, 
+      "longitude":69.195674
+    },
+
+    {
+      "id": 32,
+      "name": "Station Olmazor",
+      "category": "Subway",
+      "latitude": 41.256465, 
+      "longitude":69.195960
+    },
+
+    {
+      "id": 33,
+      "name": "Station Chilonzor",
+      "category": "Subway",
+      "latitude": 41.275106, 
+      "longitude": 69.205975
+    },
+
+    {
+      "id": 34,
+      "name": "Station Mirzo Ulugbek",
+      "category": "Subway",
+      "latitude": 41.282155, 
+      "longitude":69.210908
+    },
+
+    {
+      "id": 35,
+      "name": "Station Novza",
+      "category": "Subway",
+      "latitude": 41.292461, 
+      "longitude":69.224930
+    },
+
+    {
+      "id": 36,
+      "name": "Station Milliy Bog",
+      "category": "Subway",
+      "latitude": 41.304411, 
+      "longitude":69.234659
+    },
+
+    {
+      "id": 37,
+      "name": "Station Xalqlar Dostligi",
+      "category": "Subway",
+      "latitude": 41.311524, 
+      "longitude":69.241860
+    },
+    
+    {
+      "id": 38,
+      "name": "Station Paxtakor",
+      "category": "Subway",
+      "latitude": 41.317610, 
+      "longitude":69.256110
+    },
+
+    {
+      "id": 39,
+      "name": "Station Uzbekistan",
+      "category": "Subway",
+      "latitude": 41.310792, 
+      "longitude":69.252006
+    },
+
+    {
+      "id": 40,
+      "name": "Station Mustaqillik Maydoni",
+      "category": "Subway",
+      "latitude":41.315560, 
+      "longitude":69.271274
+    },
+
+    {
+      "id": 41,
+      "name": "Station Amir Temur Xiyoboni",
+      "category": "Subway",
+      "latitude":41.312268, 
+      "longitude":69.281506
+    },
+
+    {
+      "id": 42,
+      "name": "Station Hamid Olimjon",
+      "category": "Subway",
+      "latitude": 41.318858, 
+      "longitude":69.296248
+    },
+
+    {
+      "id": 43,
+      "name": "Station Pushkin",
+      "category": "Subway",
+      "latitude": 41.322517, 
+      "longitude":69.311766
+    },
+
+    {
+      "id": 44,
+      "name": "Station Buyuk Ipak Yoli",
+      "category": "Subway",
+      "latitude": 41.326490, 
+      "longitude":69.327985
+    },
+
+    {
+      "id": 45,
+      "name": "Station Turkistan",
+      "category": "Subway",
+      "latitude": 41.378164, 
+      "longitude":69.297137
+    },
+
+    {
+      "id": 46,
+      "name": "Station Yunusobod",
+      "category": "Subway",
+      "latitude": 41.365590, 
+      "longitude":69.291685
+    },
+
+    {
+      "id": 47,
+      "name": "Station Shahriston",
+      "category": "Subway",
+      "latitude": 41.353808, 
+      "longitude":69.288783
+    },
+
+    {
+      "id": 48,
+      "name": "Station Bodomzor",
+      "category": "Subway",
+      "latitude": 41.337663, 
+      "longitude":69.283429
+    },
+
+    {
+      "id": 49,
+      "name": "Station Minor",
+      "category": "Subway",
+      "latitude": 41.326991, 
+      "longitude":69.283788
+    },
+
+    {
+      "id": 50,
+      "name": "Station Abdulla Qodiriy",
+      "category": "Subway",
+      "latitude": 41.320612, 
+      "longitude":69.282997
+    },
+
+    {
+      "id": 51,
+      "name": "Station Yunus Rajabiy",
+      "category": "Subway",
+      "latitude": 41.313772, 
+      "longitude":69.284695
+    },
+
+     {
+      "id": 52,
+      "name": "Station Ming Orik",
+      "category": "Subway",
+      "latitude":41.300069, 
+      "longitude":69.275802
+    },
+    {
+      "id": 53,
+      "name": "Mega Planet",
+      "category": "mall",
+      "latitude": 41.367290,
+      "longitude": 69.291127
+    },
+    {
+      "id": 54,
+      "name": "HT Mall",
+      "category": "mall",
+      "latitude": 41.356380,
+      "longitude": 69.310773
+    },
+    {
+      "id": 55,
+      "name": "Rivera Mall",
+      "category": "mall",
+      "latitude": 41.339904,
+      "longitude": 69.254332
+    },
+    {
+      "id": 56,
+      "name": "Tashkent City Mall",
+      "category": "mall",
+      "latitude": 41.316244,
+      "longitude": 69.252625
+    },
+    {
+      "id": 57,
+      "name": "Next Mall",
+      "category": "mall",
+      "latitude": 41.297942,
+      "longitude": 69.249454
+    },
+    {
+      "id": 58,
+      "name": "Parus Mall",
+      "category": "mall",
+      "latitude": 41.292054,
+      "longitude": 69.211087
+    },
+    {
+      "id": 59,
+      "name": "Piramit Mall",
+      "category": "mall",
+      "latitude": 41.280632,
+      "longitude": 69.254691
+    },
+    {
+      "id": 60,
+      "name": "Chimgan Mall",
+      "category": "mall",
+      "latitude": 41.353327,
+      "longitude": 69.351117
+    },
+    {
+      "id": 61,
+      "name": "Abu Saxiy",
+      "category": "market",
+      "latitude":41.246658, 
+      "longitude": 69.166917
+    },
+    {
+      "id": 62,
+      "name": "Chorsu",
+      "category": "market",
+      "latitude":41.324283,  
+      "longitude":69.234686
+    },  
+    {
+      "id": 63,
+      "name": "Malika",
+      "category": "market",
+      "latitude":41.287928, 
+      "longitude":69.228578
+    },
+    {
+      "id": 64,
+      "name": "Oloy bozori",
+      "category": "market",
+      "latitude":41.318750,  
+      "longitude":69.284785
+    },
+    {
+      "id": 65,
+      "name": "Parkent bozori",
+      "category": "market",
+      "latitude":41.314673, 
+      "longitude":69.323179
+    },
+    {
+      "id": 66,
+      "name": "Lokomativ",
+      "category": "park",
+      "latitude":41.353510, 
+      "longitude":69.345511
+    },
+    {
+      "id": 67,
+      "name": "Yapon bog'i",
+      "category": "park",
+      "latitude":41.338062, 
+      "longitude":69.285809
+    },
+    {
+      "id": 68,
+      "name": "Botanika bo'gi",
+      "category": "park",
+      "latitude":41.343985,  
+      "longitude":69.309239
+    },
+    {
+      "id": 69,
+      "name": "Central Park",
+      "category": "park",
+      "latitude":41.315174, 
+      "longitude":69.296670
+    },
+    {
+      "id": 70,
+      "name": "Eko Park",
+      "category": "park",
+      "latitude": 41.311861, 
+      "longitude":69.294249
+    },
+    {
+      "id": 71,
+      "name": "Amir Temur Square park",
+      "category": "park",
+      "latitude": 41.312268, 
+      "longitude":69.281506
+    },
+    {
+      "id": 72,
+      "name": "Milliy Bog' park",
+      "category": "park",
+      "latitude":41.298829, 
+      "longitude":69.240552
+    },
+    {
+      "id": 73,
+      "name": "Xalqlar Do'stligi Park",
+      "category": "park",
+      "latitude":41.310981,  
+      "longitude":69.243552
+    },
+    {
+      "id": 74,
+      "name": "Magic City Park",
+      "category": "park",
+      "latitude":41.304398, 
+      "longitude":69.246077
+    },
+    {
+      "id": 75,
+      "name": "G'ofur G'ulom Parki",
+      "category": "park",
+      "latitude":41.282380, 
+      "longitude":69.216153
+    },
+    {
+      "id": 76,
+      "name": "Bunyodkor Stadioni",
+      "category": "stadium",
+      "latitude":41.279605, 
+      "longitude":69.211514
+    },
+    {
+      "id": 77,
+      "name": "Airport Islam Karimov",
+      "category": "airport",
+      "latitude":41.262317,  
+      "longitude":69.266464
+    },
+    {
+      "id": 78,
+      "name": "Janubiy Vokzal",
+      "category": "station",
+      "latitude":41.259316,  
+      "longitude":69.226179
+    },
+    {
+      "id": 79,
+      "name": "Pediatriya markazi",
+      "category": "hospital",
+      "latitude":41.358478,  
+      "longitude":69.202032
+    },
+    {
+      "id": 80,
+      "name": "UWED",
+      "category": "university",
+      "latitude":41.324496, 
+      "longitude":69.321880
+    },
+    {
+      "id": 81,
+      "name": "Qurolli kuchlar akademiyasi",
+      "category": "university",
+      "latitude":41.317694, 
+      "longitude":69.308980
+    },
+    {
+      "id": 82,
+      "name": "WestMinster Universiteti",
+      "category": "university",
+      "latitude":41.307033, 
+      "longitude":69.283447
+    },
+    {
+      "id": 83,
+      "name": "Sharqshunoslik Universiteti",
+      "category": "university",
+      "latitude":41.301607, 
+      "longitude":69.279072
+    },
+    {
+      "id": 84,
+      "name": "Webster Universiteti",
+      "category": "university",
+      "latitude":41.320328,  
+      "longitude":69.261680
+    },
+    {
+      "id": 85,
+      "name": "Iqtisodiyot Universiteti",
+      "category": "university",
+      "latitude":41.310863, 
+      "longitude":69.249272
+    },
+    {
+      "id": 86,
+      "name": "Registan University",
+      "category": "university",
+      "latitude":41.330926,  
+      "longitude":69.222809
+    },
+    {
+      "id": 87,
+      "name": "Milliy Universitet",
+      "category": "university",
+      "latitude":41.350803,  
+      "longitude":69.204754
+    },
+    {
+      "id": 88,
+      "name": "IT Park Universiteti",
+      "category": "university",
+      "latitude":41.302845, 
+      "longitude":69.314850
+    },
+    {
+      "id": 89,
+      "name": "Aniq va Ijtimoiy Fanlar Universiteti",
+      "category": "university",
+      "latitude":41.350278, 
+      "longitude":69.237584
+    },
+    {
+      "id": 90,
+      "name": "Nizomiy Nomidagi Milliy Pedagogika Universiteti",
+      "category": "university",
+      "latitude":41.272515, 
+      "longitude":69.204753
+    },
+    {
+      "id": 91,
+      "name": "Jahon Tillari Universiteti",
+      "category": "university",
+      "latitude":41.286035, 
+      "longitude":69.193875
+    },
+    {
+      "id": 92,
+      "name": "Toshkent Amaliy Fanlar Universiteti",
+      "category": "university",
+      "latitude":41.297543, 
+      "longitude":69.181712
+    },
+    {
+      "id": 93,
+      "name": "Amity Universiteti",
+      "category": "university",
+      "latitude":41.332339, 
+      "longitude":69.264596
+    },
+    {
+      "id": 94,
+      "name": "O'zbekiston Xalqaro Islom Akademiyasi",
+      "category": "university",
+      "latitude":41.323682, 
+      "longitude":69.258104
+    },
+    {
+      "id": 95,
+      "name": "JDU",
+      "category": "university",
+      "latitude":41.333239, 
+      "longitude":69.254859
+    },
+    {
+      "id": 96,
+      "name": "Politexnika Universiteti",
+      "category": "university",
+      "latitude":41.350671,  
+      "longitude":69.222092
+    },
+    {
+      "id": 97,
+      "name": "Yangi O'zbekiston Universiteti",
+      "category": "university",
+      "latitude":41.316115, 
+      "longitude":69.295664
+    },
+    {
+      "id": 98,
+      "name": "Arxitektura Instituti",
+      "category": "university",
+      "latitude":41.334332, 
+      "longitude":69.279582
+    },
+    {
+      "id": 99,
+      "name": "Toshkent Tibbiyot Pediatriya Instituti",
+      "category": "university",
+      "latitude":41.354050, 
+      "longitude":69.331951
+    },
+    {
+      "id": 100,
+      "name": "Agrar Universiteti",
+      "category": "university",
+      "latitude":41.361982, 
+      "longitude":69.340554
+    }
+  ]
+}
